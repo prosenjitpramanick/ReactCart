@@ -6,3 +6,4 @@ ReactCart/backend/app/models/__pycache__/*
 ReactCart/backend/app/routers/__pycache__/*
 ReactCart/backend/app/schemas/__pycache__/*
 ReactCart/frontend/node_modules/*
+react-tutorials/*
