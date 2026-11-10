@@ -1,0 +1,21 @@
+https://www.youtube.com/watch?v=N2S-aVdfvXg&list=PLQEaRBV9gAFvcKA4jL9BTLBfmBSGMWSOe&index=9
+https://github.com/coderarmy-notes/mern-stack-course/tree/main/04React
+
+
+Day 5
+	https://app.notion.com/p/Lecture05-useEffect-Hook-2bd3a78e0e228000a7a0f4f80a1cc793?pvs=27&qid=1%3A4da941f3-4abf-4a8a-a384-dc8b81e52dbb%3A0
+
+Day 6
+	https://app.notion.com/p/Lecture06-React-Virtual-DOM-Reconciliation-Complete-Study-Notes-2c43a78e0e228052ad82e4899bf42cb4?source=copy_link&__dm_a=1
+
+Day 7
+	https://app.notion.com/p/Lecture07-React-memo-useMemo-useCallback-2ce3a78e0e2280b69d97f561779b69c8
+
+Day 8
+	https://app.notion.com/p/Lecture08-useRef-Hook-2d63a78e0e2280d5acd2c23ad28b9bee
+
+Day 9
+	https://app.notion.com/p/Lecture08-useRef-Hook-2d63a78e0e2280d5acd2c23ad28b9bee
+
+day 10
+	https://app.notion.com/p/Lecture10-useContext-Hook-2f9a9af81c9880819a32ddd34cd099c0
